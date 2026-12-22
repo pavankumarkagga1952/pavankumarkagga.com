@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/videos.js" defer></script>
   <script src="assets/script.js" defer></script>
 </head>
 <body>
@@ -47,9 +48,30 @@
             <a class="button button-outline" href="contact.html">Contact me</a>
           </p>
         </div>
-        <div class="portrait"><img src="assets/photo.jpeg" width="704" height="669" alt="Pavan Kumar Kagga working at a laptop"></div>
+        <div class="portrait"><img src="assets/photo.jpg" width="704" height="669" alt="Pavan Kumar Kagga working at a laptop"></div>
       </div>
     </section>
+
+    <!-- The videos come from assets/videos.js -->
+    <section class="section videos" aria-labelledby="videos-title" hidden>
+      <div class="wrap">
+        <div class="video-head">
+          <h2 id="videos-title">My LinkedIn videos</h2>
+          <div class="video-arrows" hidden>
+            <button type="button" aria-label="Previous videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+            <button type="button" aria-label="More videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
+          </div>
+        </div>
+        <ul class="video-track"></ul>
+      </div>
+    </section>
+    <dialog class="video-player" aria-label="LinkedIn video">
+      <div class="video-player-bar">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Open on LinkedIn</a>
+        <button type="button">Close</button>
+      </div>
+      <iframe src="about:blank" title="LinkedIn video" allowfullscreen></iframe>
+    </dialog>
 
     <section class="section section-tint" aria-labelledby="expert-title">
       <div class="wrap split">
