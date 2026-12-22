@@ -1,352 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pavan Kumar Kagga | ServiceNow Developer</title>
-
-  <!-- Bootstrap 5 CSS -->
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
-    rel="stylesheet"
-  />
-
-  <style>
-    body {
-      scroll-behavior: smooth;
-    }
-
-    .hero {
-      background: linear-gradient(135deg, #0d6efd, #003a8f);
-      color: white;
-      padding: 80px 0;
-    }
-
-    .hero img {
-      width: 160px;
-      height: 160px;
-      object-fit: cover;
-      border: 5px solid #fff;
-    }
-
-    section {
-      padding: 5px 0;
-    }
-
-    .badge-skill {
-      margin: 5px;
-      font-size: 0.9rem;
-    }
-
-    .project-card {
-      margin-bottom: 20px;
-    }
-
-    footer {
-      background: #212529;
-      color: white;
-      padding: 20px 0;
-    }
-	.container h2,.container h3{
-	font-size:1.4rem;
-	}
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pavan Kumar Kagga | ServiceNow Technical Architect</title>
+  <meta name="description" content="ServiceNow Technical Architect in Hyderabad, India, with 12+ years in IT and 10+ years on ServiceNow.">
+  <meta property="og:title" content="Pavan Kumar Kagga | ServiceNow Technical Architect">
+  <meta property="og:description" content="ServiceNow Technical Architect in Hyderabad, India, with 12+ years in IT and 10+ years on ServiceNow.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#28367c">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/script.js" defer></script>
 </head>
-
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-  <div class="container">
-    <a class="navbar-brand" href="#">Pavan Kumar Kagga</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-	   <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link" href="#summary">Summary</a></li>
-		  <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-		  <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Pavan Kumar Kagga</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="expertise.html">Expertise</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Pavan Kumar Kagga</h1>
+          <p class="hero-role">ServiceNow Technical Architect</p>
+          <p class="hero-text">I design and build ServiceNow solutions for enterprise clients. My strongest areas are REST API integrations, scripting, Service Portal, FSM and Source to Pay (S2P). I have 12+ years in IT, with 10+ of them on ServiceNow.</p>
+          <p class="actions">
+            <a class="button button-light" href="projects.html">View projects</a>
+            <a class="button button-outline" href="contact.html">Contact me</a>
+          </p>
+        </div>
+        <div class="portrait"><img src="assets/photo.jpg" width="704" height="669" alt="Pavan Kumar Kagga working at a laptop"></div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="expert-title">
+      <div class="wrap split">
+        <h2 id="expert-title">Expert in</h2>
+        <ul class="areas">
+          <li>
+            <h3><a href="expertise.html#integrations">Integrations and REST APIs</a></h3>
+            <p>Connections between ServiceNow and procurement, ERP, endpoint management and document systems.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#scripting">ServiceNow scripting</a></h3>
+            <p>Server-side and client-side logic that automates work across the platform.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#service-portal">Service Portal</a></h3>
+            <p>Responsive portals where customers and employees find answers and make requests.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#field-service">Field Service Management (FSM)</a></h3>
+            <p>End-to-end FSM delivery on ServiceNow, including the agent workspace.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#source-to-pay">Source to Pay (S2P)</a></h3>
+            <p>Procurement, supplier and accounts payable operations on one platform.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <h2 id="timeline-title">Client work since 2016</h2>
+        <p class="lead">Select a client to see what I built. Yellow bars are current projects, and green bars are completed.</p>
+        <div class="timeline">
+          <div class="tl-axis" aria-hidden="true"><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+          <ul>
+          <li>
+            <a class="tl-row is-current" href="projects.html#uchicago-medicine">
+              <span class="tl-name">UChicago Medicine</span>
+              <span class="tl-dates">May 2026 to present</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:93.94%;width:6.06%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row" href="projects.html#cdw">
+              <span class="tl-name">CDW</span>
+              <span class="tl-dates">May 2025 to April 2026</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:84.85%;width:9.09%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row" href="projects.html#ventegra">
+              <span class="tl-name">Ventegra</span>
+              <span class="tl-dates">May 2021 to November 2025</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:48.48%;width:41.67%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row" href="projects.html#duracell">
+              <span class="tl-name">Duracell</span>
+              <span class="tl-dates">October 2022 to July 2024</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:61.36%;width:16.67%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row is-current" href="projects.html#parallel-products">
+              <span class="tl-name">Parallel Products</span>
+              <span class="tl-dates">September 2017 to present</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:15.15%;width:84.85%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row" href="projects.html#nisource">
+              <span class="tl-name">NiSource</span>
+              <span class="tl-dates">June 2017 to August 2017</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:12.88%;width:2.27%"></span></span>
+            </a>
+          </li>
+          <li>
+            <a class="tl-row" href="projects.html#life-safety-services">
+              <span class="tl-name">Life Safety Services</span>
+              <span class="tl-dates">March 2016 to December 2020</span>
+              <span class="tl-track" aria-hidden="true"><span class="tl-bar" style="left:1.52%;width:43.94%"></span></span>
+            </a>
+          </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" aria-labelledby="areas-title">
+      <div class="wrap split">
+        <h2 id="areas-title">I also work on</h2>
+        <ul class="areas">
+          <li>
+            <h3><a href="expertise.html#asset-management">IT asset management</a></h3>
+            <p>Hardware and software asset solutions that follow an asset from purchase request to disposal.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#cmdb-discovery">CMDB and Discovery</a></h3>
+            <p>Infrastructure data that incident, SLA and asset reporting can rely on.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#customer-hr-service">Customer and HR service</a></h3>
+            <p>Case management, portals and workspaces for customers, employees and the agents who help them.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#risk-compliance">Risk and compliance</a></h3>
+            <p>IRM/GRC implementations that automate policy, risk and audit work.</p>
+          </li>
+          <li>
+            <h3><a href="expertise.html#ai-virtual-agent">AI agents and Virtual Agent</a></h3>
+            <p>Self-service that finds the right answer, and hands over to a person when it can’t.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="cert-title">
+      <div class="wrap split">
+        <h2 id="cert-title">Certified by ServiceNow</h2>
+        <div>
+          <ul class="plain-list two-col">
+            <li>Certified System Administrator (CSA)</li>
+            <li>Certified Application Developer (CAD)</li>
+            <li>Certified Implementation Specialist, CSM</li>
+            <li>Certified Implementation Specialist, ITSM</li>
+            <li>Certified Implementation Specialist, Risk and Compliance (GRC)</li>
+            <li>Certified Implementation Specialist, Discovery</li>
+          </ul>
+          <p class="after-list"><a href="experience.html#certifications">See all certifications</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap closing-row">
+        <h2>Planning a ServiceNow project?</h2>
+        <a class="button button-light" href="contact.html">Contact me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Pavan Kumar Kagga<br>ServiceNow Technical Architect, Hyderabad, India</p>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="expertise.html">Expertise</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li data-linkedin hidden><a href="#">LinkedIn</a></li>
       </ul>
     </div>
-  </div>
-</nav>
-
-<!-- Hero Section -->
-<section class="hero text-center">
-  <div class="container">
-    <img src="images/pavan_image.png" class="rounded-circle mb-3" alt="Profile">
-    <h1 class="fw-bold">Pavan Kumar Kagga</h1>
-    <p class="lead">ServiceNow Developer | Sr. Software Engineer</p>
-    <p>
-      <!-- <a href="https://github.com/yourgithub" class="btn btn-light btn-sm me-2">GitHub</a> -->
-      <a href="https://ca.linkedin.com/in/pavan-kumar-kagga-936888210" class="btn btn-outline-light btn-sm">LinkedIn</a>
-    </p>
-  </div>
-</section>
-
-<!-- About -->
-<section id="about">
-  <div class="container">
-    <h2 class="text-center mb-4">About Me</h2>
-    <p class="text-center">
-      Senior Software Engineer with 10 years of hands-on ServiceNow experience and 12 years in IT overall. Specialized in platform customization, workflow automation, integrations and portal design. Passionate about delivering efficient, scalable solutions and continuously improving system performance and user experience.
-    </p>
-  </div>
-</section>
-
-<!-- Summary -->
-<section id="summary">
-  <div class="container">
-    <h2 class="text-center mb-4">Professional Summary</h2>
-    <ul>
-     <li>Information Technology Professional, ServiceNow – Certified Application Developer, Certified Implementation Specialist on CSM, Certified System Administrator, Certified Implementation Specialist on ITSM and ITIL® Foundation V3 in ITSM.</li>
-<li>12 years of IT experience, including 10 years of ServiceNow expertise, specializing in implementation, enhancements, and integrations as a Senior Software Engineer.</li>
-<li>Proven experience in designing, developing, integrating, and maintaining enterprise applications.</li>
-<li>Extensive hands-on experience with HR Service Delivery (HRSD), including HR Agent Workspace, HR Case Management, and Employee Service Center; skilled in configuring HR services, Quick Links, case and document templates (e-signature), knowledge articles, and managing full HR case lifecycles.</li>
-<li>Led HRSD data migration from Global to Scoped applications to improve HR operations and system performance.</li>
-<li>Strong experience in Customer Service Management (CSM), including standardized case management processes and CSM Playbooks implementation.</li>
-<li>Expert in ServiceNow scripting across all layers (client scripts, business rules, script includes, workflows/flows etc).</li>
-<li>Developed and executed automated tests using ServiceNow Automated Testing Framework (ATF) for Service Portal pages, widgets, and UI enhancements.</li>
-<li>Delivered end-to-end implementations of ITSM - Service Catalog, Incident, Change and Problem Configurations, and Knowledge Management, along with Service Portal.</li>
-<li>Implemented ITOM Discovery and DocuSign integrations with ServiceNow.</li>
-<li>Hands-on experience with HAM and FSM Workspace, managing assets, asset-driven work orders and tasks, maintaining HAM–FSM relationships, including end-to-end asset lifecycle management and tracking NCRs for failed or incomplete work.</li>
-<li>Hands-on experience with Inbound Email Actions, REST integrations, Scripted APIs, and MID Server installation and configuration.</li>
-<li>Solid background in relational databases, including SQL development, query optimization, and database design.</li>
-<li>Proficient in HTML, CSS, Javascript, Jquery, Bootstrap and Angular JS, ensuring cross-browser compatibility and responsive UI design.</li>
-<li>Experienced working in Agile environments, including post–go-live production support.</li>
-<li>Conducted Proof of Concept (POC) initiatives for new ServiceNow features and releases.</li>
-<li>Worked on mobile application integrations for custom ServiceNow solutions.</li>
-<li>Strong knowledge of Web APIs, Web Services, and Service Portal architecture.</li>
-<li>Experienced in using Precision Bridge Tool for ServiceNow data and configuration migrations, including validation, reconciliation, and post-migration support to ensure seamless instance transitions.</li>
-<li>Expert in configuring ServiceNow Virtual Agent with custom topics and enhancing the ESC portal through taxonomy, knowledge management, and AI Search to improve employee self-service.</li>
-
-    </ul>
-  </div>
-</section>
-
-<!-- Technical Skills -->
-<section id="skills" class="bg-light">
-  <div class="container text-center">
-    <h2 class="mb-4">Technical Skills</h2>
-    <span class="badge bg-primary badge-skill">C</span>
-    <span class="badge bg-primary badge-skill">Core Java</span>
-    <span class="badge bg-primary badge-skill">SQL</span>
-    <span class="badge bg-primary badge-skill">ServiceNow</span>
-    <span class="badge bg-primary badge-skill">JavaScript</span>
-    <span class="badge bg-primary badge-skill">JQuery</span>
-    <span class="badge bg-primary badge-skill">AngularJS</span>
-    <span class="badge bg-primary badge-skill">Glide Script</span>
-    <span class="badge bg-primary badge-skill">Jelly</span>
-    <span class="badge bg-primary badge-skill">HTML</span>
-    <span class="badge bg-primary badge-skill">CSS</span>
-    <span class="badge bg-primary badge-skill">Bootstrap</span>
-    <span class="badge bg-primary badge-skill">MySQL</span>
-    <span class="badge bg-primary badge-skill">JDBC</span>
-    <span class="badge bg-primary badge-skill">Servlets & JSP</span>
-    <span class="badge bg-primary badge-skill">PHP</span>
-    <span class="badge bg-primary badge-skill">Photoshop CS5/CS6</span>
-    <span class="badge bg-primary badge-skill">Apache Tomcat</span>
-    <span class="badge bg-primary badge-skill">Dreamweaver</span>
-    <span class="badge bg-primary badge-skill">Precision Bridge</span>
-  </div>
-</section>
-
-<!-- Professional Experience -->
-<section id="projects">
-  <div class="container">
-
-  <h2 class="text-center mb-4">Projects</h2>
-
-  <!-- Project 1 -->
-  <section class="project">
-    <h2>#1 Project: CDW Corporation | May 2025 – December 2025</h2>
-    <p><strong>Client:</strong> CDW Corporation</p>
-    <p><strong>Role:</strong> Sr. ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 6</p>
-    <p><strong>Description:</strong> V-Soft partnered with CDW, a leading multinational technology solutions provider that helps organizations design, build, and manage their IT environments. Acts as a technology advisor, understanding customer needs and recommending the right solutions. Partners with major technology vendors (Microsoft, Cisco, ServiceNow, AWS, etc.)</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Lead configuration and customization of ServiceNow HRSD, HR Agent Workspace, and Employee Service Center (ESC) Portal.</li>
-      <li>Design and manage HR services, Quick Links, case and document templates (e-signature), and knowledge articles to support end-to-end HR case lifecycles.</li>
-      <li>Implement HR workflows, SLAs, and automation to improve efficiency and employee experience.</li>
-      <li>Ensure security, role-based access, and user criteria compliance across HRSD applications.</li>
-      <li>Provide post–go-live support, issue resolution, and continuous improvement in an Agile environment.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – HRSD, HR Agent Workspace, ESC Portal</p>
-  </section>
-
-  <!-- Project 2 -->
-  <section class="project">
-    <h2>#2 Project: Ventegra | May 2021 – November 2025</h2>
-    <p><strong>Client:</strong> Ventegra</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 7</p>
-    <p><strong>Objective:</strong> Implement ServiceNow CSM to streamline customer service, improve incident resolution times, and optimize IT processes.</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Conduct meetings with client to understand needs and pain points; analyze existing workflows for improvement.</li>
-      <li>Design Service Catalog for easy service requests.</li>
-      <li>Use Precision Bridge tool for secure application data replication and archiving.</li>
-      <li>Customize ServiceNow to align with IT processes, including CSM modules and Service Catalog offerings.</li>
-      <li>Involved in technical and functional design requirements for ServiceNow.</li>
-      <li>Provide application access based on custom roles.</li>
-      <li>Developed in CSM and Service Portal using HTML, CSS, Bootstrap, JavaScript, JQuery, and Angular JS.</li>
-      <li>Manage database design, tables, import sets, and update sets.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – CSM, CSM Playbooks, Service Portal</p>
-  </section>
-
-  <!-- Project 3 -->
-  <section class="project">
-    <h2>#3 Project: Duracell | October 2022 – July 2024</h2>
-    <p><strong>Client:</strong> Duracell</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 10</p>
-    <p><strong>Description:</strong> V-Soft partnered with Duracell to execute automation initiatives using ServiceNow and RPA. Worked with Duracell’s Automation Manager to implement software robots and AI solutions.</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Research, design, evaluate, integrate, and maintain software applications.</li>
-      <li>Involved in technical and functional design requirements for ServiceNow.</li>
-      <li>Provide application access based on custom roles.</li>
-      <li>Work with ITSM and Service Portal using HTML, CSS, Bootstrap, JavaScript, JQuery, Angular JS.</li>
-      <li>Database design including tables, import sets, and update sets.</li>
-      <li>Develop and manage REST APIs, Outbound REST & SOAP Messages, Notifications, and scripts.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – ITSM</p>
-  </section>
-
-  <!-- Project 4 -->
-  <section class="project">
-    <h2>#4 Project: LSS (Life Safety Services) | March 2016 - December 2020</h2>
-    <p><strong>Client:</strong> Life Safety Services</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 10</p>
-    <p><strong>Description:</strong> LSS is a leading fire and life safety service provider across the US and Canada. They required a ServiceNow application to support their operations.</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Research, design, evaluate, integrate, and maintain software applications.</li>
-      <li>Responsible for scripting implementation in ServiceNow.</li>
-      <li>Provide application access based on custom roles.</li>
-      <li>Develop CMS and Service Portal using HTML, CSS, Bootstrap, JavaScript, JQuery, Angular JS.</li>
-      <li>Database design, including tables, import sets, and update sets.</li>
-      <li>CMS design: UI macros, UI pages, dynamic contents.</li>
-      <li>Build Scripted REST APIs, Outbound REST Messages, Notifications, and scripts.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – CMS, UI Macros, Pages, Dynamic Contents, Scripts</p>
-  </section>
-
-  <!-- Project 5 -->
-  <section class="project">
-    <h2>#5 Project: Parallel Products | September 2017 – December 2019</h2>
-    <p><strong>Client:</strong> Parallel Products</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 12</p>
-    <p><strong>Description:</strong> Parallel Products is a leader in unsaleable beverage destruction and recycling in North America.</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Involved in technical and functional design requirements for ServiceNow.</li>
-      <li>Provide application access based on roles.</li>
-      <li>Developed UI in ServiceNow Forms, Lists, Views, Notifications, Knowledge, Reports, etc.</li>
-      <li>Write UI Actions, Client Scripts, Business Rules, SLAs, Notifications, Reports, and Script Includes.</li>
-      <li>Automate data population on DocuSign documents; implement CSM, domain separation, case management features.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – Scripts, Actions, Script Includes, Reports, Notifications</p>
-  </section>
-
-  <!-- Project 6 -->
-  <section class="project">
-    <h2>#6 Project: NiSource | June 2017 - August 2017</h2>
-    <p><strong>Client:</strong> NiSource</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Team Size:</strong> 7</p>
-    <p><strong>Description:</strong> NiSource is a major regulated utility company serving millions of gas and electric customers across seven US states. They required ServiceNow reporting for incident, problem, and change management.</p>
-    <p><strong>Responsibilities:</strong></p>
-    <ul>
-      <li>Involved in technical and functional design requirements for ServiceNow.</li>
-      <li>Worked on CMDB tables, adding CIs and relating them to Towers.</li>
-      <li>Customize SLAs and ensure SLA conditions are met.</li>
-      <li>Develop custom reports for Incident, Request, Survey, and Service Operations.</li>
-      <li>Generate reports using Scheduled Jobs, Script Includes, and UI Pages.</li>
-      <li>Handle inbound and outbound email notifications and reports.</li>
-      <li>Maintain Sprint documents in PPM; move update sets between instances.</li>
-      <li>Regular client interaction for requirement clarification.</li>
-    </ul>
-    <p><strong>Technologies Used:</strong> ServiceNow – Scripts, Script Includes, SLAs, UI Pages, Scheduled Jobs</p>
-  </section>
-
-  </div>
-
-</section>
-
-
-<section id="experience">
- <div class="container">
-  <h2 class="text-center mb-4">Professional Experience</h2>
-
-  <!-- Experience 1 -->
-  <section class="experience">
-    <h3>V-Soft Consulting Corporation India | January 2016 - Present</h3>
-    <p><strong>Designation:</strong> Sr. Software Engineer / Tech Lead / Associate Architect</p>
-    <p><strong>Role:</strong> On ServiceNow</p>
-    <p><strong>Location:</strong> Hyderabad, India</p>
-  </section>
-
-  <!-- Experience 2 -->
-  <section class="experience">
-    <h3>Lintex Computer Group (under V-Soft Consulting Corporation) | March 2021 – January 2024</h3>
-    <p><strong>Designation:</strong> Sr. Software Engineer</p>
-    <p><strong>Role:</strong> ServiceNow Developer</p>
-    <p><strong>Location:</strong> Toronto, Canada</p>
-  </section>
-
-  <!-- Experience 3 -->
-  <section class="experience">
-    <h3>Iden Solutions Pvt Ltd | November 2013 - December 2015</h3>
-    <p><strong>Designation:</strong> UI Developer</p>
-    <p><strong>Role:</strong> UI Designer and Developer</p>
-    <p><strong>Location:</strong> Hyderabad, India</p>
-  </section>
-</div>
-</section>
-
-
-<!-- Education -->
-<section id="education" class="bg-light">
-  <div class="container">
-    <h2 class="text-center mb-4">Education</h2>
-    <ul>
-      <li><strong>Master of Computer Applications (MCA)</strong> – JNTU, Kakinada, Andhra Pradesh, 2012 | Aggregate: 79%</li>
-    </ul>
-  </div>
-</section>
-
-<!-- Contact -->
-<section id="contact">
-  <div class="container text-center">
-    <h2 class="mb-4">Contact</h2>
-    <p>Email: <a href="mailto:pavansnow2016@gmail.com">pavansnow2016@gmail.com</a> Modile: +91 9581133750</p>
-    <p>Location: India, Hyderabd</p>
-  </div>
-</section>
-
-<!-- Footer -->
-<footer class="text-center">
-  © 2026 Pavan Kumar Kagga · ServiceNow Developer
-</footer>
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </footer>
 </body>
 </html>
-
-
-
-
-
-
-
