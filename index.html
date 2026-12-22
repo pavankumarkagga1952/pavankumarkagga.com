@@ -14,7 +14,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&amp;display=swap">
   <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/videos.js" defer></script>
   <script src="assets/script.js" defer></script>
 </head>
 <body>
@@ -52,7 +51,48 @@
       </div>
     </section>
 
-    <!-- The videos come from assets/videos.js -->
+    <!-- ============ MY LINKEDIN VIDEOS: EDIT HERE ============
+         link:  paste the full LinkedIn post address between the quotes
+         title: the words shown under the video
+         image: optional cover picture, for example assets/video-1.jpg
+         Videos without a link stay hidden on the website.
+         To add more, copy one block and paste it below the last one. -->
+    <script>
+    const VIDEOS = [
+      {
+        link: "https://lnkd.in/p/gqGe4Vyd",
+        title: "My LinkedIn video 1",
+        image: ""
+      },
+      {
+        link: "https://lnkd.in/p/gqGe4Vyd",
+        title: "My LinkedIn video 2",
+        image: ""
+      },
+      {
+        link: "https://lnkd.in/p/gqGe4Vyd",
+        title: "My LinkedIn video 3",
+        image: ""
+      },
+      {
+        link: "PASTE LINK OF VIDEO 4",
+        title: "Title of video 4",
+        image: ""
+      },
+      {
+        link: "PASTE LINK OF VIDEO 5",
+        title: "Title of video 5",
+        image: ""
+      },
+      {
+        link: "PASTE LINK OF VIDEO 6",
+        title: "Title of video 6",
+        image: ""
+      },
+    ].filter((video) => video.link.trim().startsWith("http"));
+    </script>
+    <!-- ============ END OF VIDEO LIST ============ -->
+
     <section class="section videos" aria-labelledby="videos-title" hidden>
       <div class="wrap">
         <div class="video-head">
