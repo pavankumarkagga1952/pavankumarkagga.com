@@ -46,53 +46,15 @@
           <p class="actions">
             <a class="button button-light" href="projects.html">View projects</a>
             <a class="button button-outline" href="contact.html">Contact me</a>
-            <a class="button button-outline" href="https://www.linkedin.com/in/pavan-kumar-kagga-936888210/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> Connect on LinkedIn</a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/pavan-kumar-kagga-936888210/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
           </p>
         </div>
         <div class="portrait"><img src="assets/photo.jpeg" width="704" height="669" alt="Pavan Kumar Kagga working at a laptop"></div>
       </div>
     </section>
 
-    <!-- ============ MY LINKEDIN VIDEOS: EDIT HERE ============
-         Video 1 is a video player further down: search for VIDEO 1 PLAYER.
-         The videos after it are listed here:
-         link:  paste the full LinkedIn post address between the quotes
-         title: the words shown under the video
-         image: optional cover picture, for example assets/video-1.jpg
-         Videos without a link stay hidden on the website.
-         To add more, copy one block and paste it below the last one. -->
-    <script>
-    const VIDEOS = [
-      {
-        link: "https://www.linkedin.com/posts/pavan-kumar-kagga-936888210_servicenow-sourcetopay-s2p-activity-7535547039607201792-h2L7?utm_source=li_share&utm_content=feedcontent&utm_medium=g_dt_web&utm_campaign=copy",
-        title: "ServiceNow Source to Pay (S2P)",
-        image: ""
-      },
-      {
-        link: "https://www.linkedin.com/posts/pavan-kumar-kagga-936888210_servicenow-servicenowaustralia-digitaltransformation-activity-7536270336892358657-cYcu?utm_source=li_share&utm_content=feedcontent&utm_medium=g_dt_web&utm_campaign=copy",
-        title: "ServiceNow and digital transformation",
-        image: ""
-      },
-      {
-        link: "PASTE LINK OF VIDEO 4",
-        title: "Title of video 4",
-        image: ""
-      },
-      {
-        link: "PASTE LINK OF VIDEO 5",
-        title: "Title of video 5",
-        image: ""
-      },
-      {
-        link: "PASTE LINK OF VIDEO 6",
-        title: "Title of video 6",
-        image: ""
-      },
-    ].filter((video) => video.link.trim().startsWith("http"));
-    </script>
-    <!-- ============ END OF VIDEO LIST ============ -->
-
-    <section class="section videos" aria-labelledby="videos-title" hidden>
+    <!-- ============ MY LINKEDIN VIDEOS: START ============ -->
+    <section class="section videos" aria-labelledby="videos-title">
       <div class="wrap">
         <div class="video-head">
           <h2 id="videos-title">My LinkedIn videos</h2>
@@ -102,35 +64,31 @@
           </div>
         </div>
         <ul class="video-track">
-          <!-- VIDEO 1 PLAYER: plays assets/video-1.mp4 if you upload it, otherwise the LinkedIn file -->
+          <!-- Video 1 -->
           <li>
-            <video id="video-1" controls playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/9; background:#28367c;">
-              <source src="assets/video-1.mp4" type="video/mp4">
-              <source src="https://dms.licdn.com/playlist/vid/v2/D5605AQHn_uBpIx5qZg/mp4-720p-30fp-crf28/B56aJlq5ueGoB8-/0/1797002083236?e=2147483647&amp;v=beta&amp;t=-kshI-1B0LgFTohGw2Fpw48_BxSoVXt2pz7JuUr7Jqw" type="video/mp4">
+            <video controls playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/9; background:#28367c;">
+              <source src="https://dms.licdn.com/playlist/vid/v2/D5605AQHn_uBpIx5qZg/mp4-720p-30fp-crf28/B56aJlq5ueGoB8-/0/1797002083236?e=2147483647&v=beta&t=-kshI-1B0LgFTohGw2Fpw48_BxSoVXt2pz7JuUr7Jqw" type="video/mp4">
             </video>
             <span class="video-title">AI and ServiceNow</span>
           </li>
+          <!-- Video 2 -->
+          <li>
+            <video controls playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/9; background:#28367c;">
+              <source src="https://dms.licdn.com/playlist/vid/v2/D5605AQGgpsuKSKcbjg/mp4-640p-30fp-crf28/B56aJOkAUsHMCM-/0/1796614411946?e=2147483647&v=beta&t=QtbpoTQ_3LknOTXftYNp7hyGBQ9zMK1Wmffyr7qfmCA" type="video/mp4">
+            </video>
+            <span class="video-title">ServiceNow Source to Pay (S2P)</span>
+          </li>
+          <!-- Video 3 -->
+          <li>
+            <video controls playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/9; background:#28367c;">
+              <source src="https://dms.licdn.com/playlist/vid/v2/D5605AQEOmpUh2Q6uPQ/mp4-640p-30fp-crf28/B56aJY13qHKYCM-/0/1796786861134?e=2147483647&v=beta&t=5eC_m6_f9FiKnX5bZOV_Aamlre5lkaXRc5k2pmXzckU&quot" type="video/mp4">
+            </video>
+            <span class="video-title">ServiceNow Australia Upgrade</span>
+          </li>
         </ul>
-        <script>
-        // If neither video file loads, show the LinkedIn post instead
-        document.querySelector("#video-1 source:last-of-type").addEventListener("error", () => {
-          const post = document.createElement("iframe");
-          post.src = "https://www.linkedin.com/embed/feed/update/urn:li:activity:7537173059745726464?compact=1";
-          post.title = "AI and ServiceNow";
-          post.allowFullscreen = true;
-          post.style.cssText = "display:block; width:100%; height:25rem; border:0;";
-          document.querySelector("#video-1").replaceWith(post);
-        });
-        </script>
       </div>
     </section>
-    <dialog class="video-player" aria-label="LinkedIn video">
-      <div class="video-player-bar">
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">Open on LinkedIn</a>
-        <button type="button">Close</button>
-      </div>
-      <iframe src="about:blank" title="LinkedIn video" allowfullscreen></iframe>
-    </dialog>
+    <!-- ============ MY LINKEDIN VIDEOS: END ============ -->
 
     <section class="section section-tint" aria-labelledby="expert-title">
       <div class="wrap split">
