@@ -1,6 +1,5 @@
-// Paste your LinkedIn profile address between the quotes.
-// The LinkedIn links on the site stay hidden until you do.
-const LINKEDIN_URL = "";
+// Your LinkedIn profile address, used in the footer and on the contact page
+const LINKEDIN_URL = "https://www.linkedin.com/in/pavan-kumar-kagga-936888210/";
 
 document.documentElement.classList.add("js");
 
@@ -77,7 +76,7 @@ if (videoSection && typeof VIDEOS !== "undefined" && VIDEOS.length) {
     const cover = document.createElement("span");
     cover.className = video.image ? "video-cover" : "video-cover uses-photo";
     const picture = document.createElement("img");
-    picture.src = video.image || "assets/photo.jpg";
+    picture.src = video.image || document.querySelector(".portrait img").src;
     picture.alt = "";
     const play = document.createElement("span");
     play.className = "video-play";
