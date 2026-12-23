@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/script.js" defer></script>
 </head>
@@ -45,6 +46,7 @@
           <p class="actions">
             <a class="button button-light" href="projects.html">View projects</a>
             <a class="button button-outline" href="contact.html">Contact me</a>
+            <a class="button button-outline" href="https://www.linkedin.com/in/pavan-kumar-kagga-936888210/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> Connect on LinkedIn</a>
           </p>
         </div>
         <div class="portrait"><img src="assets/photo.jpeg" width="704" height="669" alt="Pavan Kumar Kagga working at a laptop"></div>
@@ -52,6 +54,8 @@
     </section>
 
     <!-- ============ MY LINKEDIN VIDEOS: EDIT HERE ============
+         Video 1 is a video player further down: search for VIDEO 1 PLAYER.
+         The videos after it are listed here:
          link:  paste the full LinkedIn post address between the quotes
          title: the words shown under the video
          image: optional cover picture, for example assets/video-1.jpg
@@ -60,18 +64,13 @@
     <script>
     const VIDEOS = [
       {
-        link: "https://lnkd.in/p/gqGe4Vyd",
-        title: "My LinkedIn video 1",
-        image: ""
-      },
-      {
         link: "https://www.linkedin.com/posts/pavan-kumar-kagga-936888210_servicenow-sourcetopay-s2p-activity-7535547039607201792-h2L7?utm_source=li_share&utm_content=feedcontent&utm_medium=g_dt_web&utm_campaign=copy",
-        title: "My LinkedIn video 2",
+        title: "ServiceNow Source to Pay (S2P)",
         image: ""
       },
       {
         link: "https://www.linkedin.com/posts/pavan-kumar-kagga-936888210_servicenow-servicenowaustralia-digitaltransformation-activity-7536270336892358657-cYcu?utm_source=li_share&utm_content=feedcontent&utm_medium=g_dt_web&utm_campaign=copy",
-        title: "My LinkedIn video 3",
+        title: "ServiceNow and digital transformation",
         image: ""
       },
       {
@@ -102,7 +101,27 @@
             <button type="button" aria-label="More videos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
           </div>
         </div>
-        <ul class="video-track"></ul>
+        <ul class="video-track">
+          <!-- VIDEO 1 PLAYER: plays assets/video-1.mp4 if you upload it, otherwise the LinkedIn file -->
+          <li>
+            <video id="video-1" controls playsinline preload="metadata" style="display:block; width:100%; aspect-ratio:16/9; background:#28367c;">
+              <source src="assets/video-1.mp4" type="video/mp4">
+              <source src="https://dms.licdn.com/playlist/vid/v2/D5605AQHn_uBpIx5qZg/mp4-720p-30fp-crf28/B56aJlq5ueGoB8-/0/1797002083236?e=2147483647&amp;v=beta&amp;t=-kshI-1B0LgFTohGw2Fpw48_BxSoVXt2pz7JuUr7Jqw" type="video/mp4">
+            </video>
+            <span class="video-title">AI and ServiceNow</span>
+          </li>
+        </ul>
+        <script>
+        // If neither video file loads, show the LinkedIn post instead
+        document.querySelector("#video-1 source:last-of-type").addEventListener("error", () => {
+          const post = document.createElement("iframe");
+          post.src = "https://www.linkedin.com/embed/feed/update/urn:li:activity:7537173059745726464?compact=1";
+          post.title = "AI and ServiceNow";
+          post.allowFullscreen = true;
+          post.style.cssText = "display:block; width:100%; height:25rem; border:0;";
+          document.querySelector("#video-1").replaceWith(post);
+        });
+        </script>
       </div>
     </section>
     <dialog class="video-player" aria-label="LinkedIn video">
